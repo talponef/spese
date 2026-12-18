@@ -68,3 +68,4 @@ body.hm{padding-bottom:0;overflow:hidden}body.hm #app{padding:0;max-width:560px}
 .pm button{width:70px;height:70px;border-radius:50%;border:5px solid;background:var(--bg);font-size:36px;line-height:1;padding:0}
 .mn{border-color:#f58a8a!important;color:#f58a8a}.pl{border-color:var(--ac)!important;color:var(--ac)}
 label small{color:var(--mu);font-size:12px}
+.sw{width:44px;height:26px;border-radius:13px;border:0;background:#bbb;position:relative;padding:0;flex:none}.sw::after{content:'';position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}.sw.on::after{left:21px}.dim{opacity:.5}
